@@ -3,146 +3,467 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Happy Birthday, My Love 💜</title>
-    <link rel="stylesheet" href="style.css">
+    <title>I made something for you, Rishi 💜</title>
+    <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-    <!-- Navigation -->
-    <nav class="navbar">
-        <div class="nav-container">
-            <span class="nav-logo">🐱 My Love 💜</span>
-            <ul class="nav-menu">
-                <li><a href="#home" class="nav-link">Home</a></li>
-                <li><a href="#childhood" class="nav-link">Our Story</a></li>
-                <li><a href="#chemistry" class="nav-link">Chemistry</a></li>
-                <li><a href="#future" class="nav-link">Future</a></li>
-                <li><a href="#message" class="nav-link">Message</a></li>
+    <!-- Opening Screen -->
+    <div id="openingScreen" class="opening-screen active">
+        <div class="vscode-window">
+            <div class="window-header">
+                <span class="window-title">❤️ I made something for you, Rishi &lt;3</span>
+            </div>
+            <div class="window-content">
+                <div class="opening-message">
+                    <p>I made something for you, Rishi 💜</p>
+                    <p style="margin-top: 30px;">Wanna open it?</p>
+                    <div class="button-container">
+                        <button id="yesBtn" class="btn yes-btn">YES</button>
+                        <button id="noBtn" class="btn no-btn">NO</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Angry Cat -->
+        <div id="angryCat" class="angry-cat hidden">
+            <div class="cat-face">😾</div>
+            <div class="cat-message"></div>
+        </div>
+    </div>
+
+    <!-- Main Application -->
+    <div id="mainApp" class="main-app hidden">
+        <!-- Sidebar -->
+        <div class="sidebar">
+            <div class="folder-name">📁 OUR STORY</div>
+            <ul class="file-list">
+                <li class="file-item active" data-file="birthday">
+                    <span class="file-icon">🎂</span>
+                    <span class="file-name">happy_birthday.exe</span>
+                </li>
+                <li class="file-item" data-file="first-meeting">
+                    <span class="file-icon">📍</span>
+                    <span class="file-name">our_first_meeting.js</span>
+                </li>
+                <li class="file-item" data-file="reasons">
+                    <span class="file-icon">🐾</span>
+                    <span class="file-name">reasons_i_love_you.py</span>
+                </li>
+                <li class="file-item" data-file="future">
+                    <span class="file-icon">🌅</span>
+                    <span class="file-name">future_plans.ts</span>
+                </li>
+                <li class="file-item" data-file="secret">
+                    <span class="file-icon">🔒</span>
+                    <span class="file-name">secret_message.txt</span>
+                </li>
+                <li class="file-item" data-file="forever">
+                    <span class="file-icon">❤️</span>
+                    <span class="file-name">our_forever.md</span>
+                </li>
             </ul>
         </div>
-    </nav>
 
-    <!-- Home Section -->
-    <section id="home" class="hero-section">
-        <div class="hero-content">
-            <h1 class="hero-title">I made something for you, Rishi 💖</h1>
-            <div class="cat-animation">🐱</div>
-            <button class="cta-button">Wanna open it?</button>
-            <p class="hero-subtitle">YES 💜</p>
+        <!-- Editor Area -->
+        <div class="editor-area">
+            <!-- Happy Birthday Section -->
+            <div id="birthday" class="section birthday-section active">
+                <div class="editor-header">
+                    <div class="file-tab">🎂 happy_birthday.exe</div>
+                </div>
+                <div class="editor-content birthday-content">
+                    <div class="birthday-celebration">
+                        <h1 class="celebration-title">🎂 BIRTHDAY LAUNCH SEQUENCE 🎂</h1>
+                        <div class="progress-bar">
+                            <div class="progress-fill"></div>
+                        </div>
+                        <div class="terminal-output">
+                            <div class="terminal-line">Launching birthday module...</div>
+                            <div class="terminal-line">████████████████████ 100%</div>
+                        </div>
+                        <div class="terminal-section">
+                            <div class="terminal-line typing-animation">> Verifying birthday status...</div>
+                            <div class="terminal-line typing-animation">> Birthday confirmed ✅</div>
+                            <div class="terminal-line typing-animation">> Scanning age...</div>
+                            <div class="terminal-line typing-animation">> Another year older detected.</div>
+                            <div class="terminal-line typing-animation">> Initiating glow-up analysis...</div>
+                        </div>
+
+                        <div class="pause-section"></div>
+
+                        <div class="terminal-section">
+                            <div class="terminal-line typing-animation">> Handsomeness increased by 13%.</div>
+                            <div class="terminal-line typing-animation">> Wisdom increased by 4%.</div>
+                            <div class="terminal-line typing-animation">> Cuteness levels exceed safe limits.</div>
+                            <div class="terminal-line typing-animation">> Girlfriend affection level: MAXIMUM ❤️</div>
+                        </div>
+
+                        <div class="pause-section"></div>
+
+                        <div class="terminal-section">
+                            <div class="terminal-line typing-animation">> Loading archival footage...</div>
+                        </div>
+
+                        <div class="camera-section">
+                            <div class="sleeping-cat">
+                                <span class="cat-emoji">(=^._.^=)zzz</span>
+                            </div>
+                            <div class="digital-camera">
+                                <div class="camera-body">
+                                    <div class="camera-screen">
+                                        <img id="babyPhoto" src="placeholder-baby.jpg" alt="Baby Rishi">
+                                    </div>
+                                    <div class="camera-flash"></div>
+                                    <div class="camera-buttons">
+                                        <div class="btn-group">
+                                            <div class="small-btn"></div>
+                                            <div class="small-btn"></div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="floating-elements">
+                                <div class="float-star">⭐</div>
+                                <div class="float-heart">💕</div>
+                                <div class="float-cat">🐱</div>
+                                <div class="float-heart">💕</div>
+                                <div class="float-star">⭐</div>
+                            </div>
+                        </div>
+
+                        <div class="caption-section">
+                            <h2>Happy Birthday, Love!!</h2>
+                            <p>Before the beard, (woh toh abhi bhi nahi hai 😌)</p>
+                            <p>Before adulthood,</p>
+                            <p>Before responsibilities.</p>
+                            <p style="margin-top: 20px;">There was just this tiny human</p>
+                            <p>who somehow grew up into my favorite person.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- First Meeting Section -->
+            <div id="first-meeting" class="section first-meeting-section">
+                <div class="editor-header">
+                    <div class="file-tab">📍 our_first_meeting.js</div>
+                </div>
+                <div class="editor-content code-content pink-theme">
+                    <div class="code-block">
+                        <div class="code-line"><span class="comment">// Our first meeting ✨</span></div>
+                        <div class="code-line"></div>
+                        <div class="code-line"><span class="keyword">const</span> <span class="variable">firstMeeting</span> = {</div>
+                        <div class="code-line"><span class="property">outfit</span>: <span class="string">"small polo tee, baggy grey sweatpants and huge specs"</span>,</div>
+                        <div class="code-line"><span class="property">firstWords</span>: <span class="string">"That would be time consuming, sir."</span>,</div>
+                        <div class="code-line"><span class="property">firstThought</span>: <span class="string">"Exactly what I was thinking."</span>,</div>
+                        <div class="code-line"><span class="property">realization</span>: <span class="string">"Yep. This might be The One."</span></div>
+                        <div class="code-line">};</div>
+                        <div class="code-line"></div>
+                        <div class="code-line"><span class="comment">// Status update:</span></div>
+                        <div class="code-line"><span class="function">console</span>.<span class="method">log</span>(<span class="string">"Loved your energy ever since. 💜"</span>);</div>
+                    </div>
+
+                    <div class="terminal-section">
+                        <div class="terminal-line typing-animation">> Running chemistry.exe...</div>
+                        <div class="terminal-line typing-animation">> Unexpected compatibility detected.</div>
+                        <div class="terminal-line typing-animation">> Side effects may include:</div>
+                        <div class="terminal-line typing-animation">> smiling at phone screens,</div>
+                        <div class="terminal-line typing-animation">> waiting for texts,</div>
+                        <div class="terminal-line typing-animation">> and missing someone 24/7.</div>
+                    </div>
+
+                    <div class="polaroid-section">
+                        <div class="peeking-cat-small">🐱</div>
+                        <div class="floating-hearts-section">
+                            <div class="float-heart">💕</div>
+                            <div class="float-heart">💕</div>
+                            <div class="float-heart">💕</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Reasons I Love You Section -->
+            <div id="reasons" class="section reasons-section">
+                <div class="editor-header">
+                    <div class="file-tab">🐾 reasons_i_love_you.py</div>
+                </div>
+                <div class="editor-content code-content purple-theme">
+                    <div class="code-block">
+                        <div class="code-line"><span class="comment"># reasons_i_love_you.py</span></div>
+                        <div class="code-line"></div>
+                        <div class="code-line"><span class="variable">reasons</span> = [</div>
+                        <div class="code-line array-item"><span class="string">"your eyes"</span>,</div>
+                        <div class="code-line array-item"><span class="string">"your smile"</span>,</div>
+                        <div class="code-line array-item"><span class="string">"your habits"</span>,</div>
+                        <div class="code-line array-item"><span class="string">"your laugh"</span>,</div>
+                        <div class="code-line array-item"><span class="string">"your kindness"</span>,</div>
+                        <div class="code-line array-item"><span class="string">"your soul"</span>,</div>
+                        <div class="code-line array-item"><span class="string">"your chaos"</span>,</div>
+                        <div class="code-line array-item"><span class="string">"your comfort"</span>,</div>
+                        <div class="code-line array-item"><span class="string">"your heart"</span>,</div>
+                        <div class="code-line array-item"><span class="string">"your existence"</span></div>
+                        <div class="code-line">]</div>
+                        <div class="code-line"></div>
+                        <div class="code-line"><span class="comment"># calculating remaining reasons...</span></div>
+                    </div>
+
+                    <div class="terminal-section">
+                        <div class="terminal-line typing-animation error">> ERROR:</div>
+                        <div class="terminal-line typing-animation error">> Array size exceeded memory allocation.</div>
+                    </div>
+
+                    <div class="terminal-section">
+                        <div class="terminal-line typing-animation">> Expanding database...</div>
+                        <div class="terminal-line typing-animation">> Still not enough space.</div>
+                    </div>
+
+                    <div class="code-block expanded-reasons">
+                        <div class="code-line"><span class="variable">reasons</span> = [</div>
+                        <div class="code-line array-item"><span class="string">"your eyes"</span>,</div>
+                        <div class="code-line array-item"><span class="string">"your nose"</span>,</div>
+                        <div class="code-line array-item"><span class="string">"your ears"</span>,</div>
+                        <div class="code-line array-item"><span class="string">"your smile"</span>,</div>
+                        <div class="code-line array-item"><span class="string">"your habits"</span>,</div>
+                        <div class="code-line array-item"><span class="string">"your quirks"</span>,</div>
+                        <div class="code-line array-item"><span class="string">"your heart"</span>,</div>
+                        <div class="code-line array-item"><span class="string">"your soul"</span>,</div>
+                        <div class="code-line array-item"><span class="string">"your dreams"</span>,</div>
+                        <div class="code-line array-item"><span class="string">"your laugh"</span>,</div>
+                        <div class="code-line array-item"><span class="string">"your kindness"</span>,</div>
+                        <div class="code-line array-item"><span class="string">"your existence"</span>,</div>
+                        <div class="code-line array-item"><span class="string">"and basically every single part of you."</span></div>
+                        <div class="code-line">]</div>
+                    </div>
+
+                    <div class="terminal-section">
+                        <div class="terminal-line typing-animation">> Final calculation complete.</div>
+                        <div class="terminal-line typing-animation">Result:</div>
+                        <div class="terminal-line typing-animation"></div>
+                        <div class="terminal-line typing-animation result-text">Not parts of you.</div>
+                        <div class="terminal-line typing-animation"></div>
+                        <div class="terminal-line typing-animation result-text">Just...</div>
+                        <div class="terminal-line typing-animation"></div>
+                        <div class="terminal-line typing-animation result-text highlight">all of you. 💜</div>
+                    </div>
+
+                    <div class="cat-audit">
+                        <div class="audit-cat">(=^･ω･^=)</div>
+                        <div class="audit-message">Yeah, she wasn't kidding.</div>
+                    </div>
+
+                    <div class="terminal-section">
+                        <div class="terminal-line typing-animation">> Comprehensive boyfriend audit completed.</div>
+                        <div class="terminal-line typing-animation"></div>
+                        <div class="terminal-line typing-animation result-text">Result:</div>
+                        <div class="terminal-line typing-animation rating">10/10.</div>
+                        <div class="terminal-line typing-animation"></div>
+                        <div class="terminal-line typing-animation result-text">Would fall in love again.</div>
+                    </div>
+
+                    <div class="paw-prints">
+                        <span class="paw">🐾</span>
+                        <span class="paw">🐾</span>
+                        <span class="paw">🐾</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Future Plans Section -->
+            <div id="future" class="section future-section">
+                <div class="editor-header">
+                    <div class="file-tab">🌅 future_plans.ts</div>
+                </div>
+                <div class="editor-content code-content blue-theme">
+                    <div class="code-block">
+                        <div class="code-line"><span class="comment">// future_plans.ts ✈️🏠❤️</span></div>
+                        <div class="code-line"></div>
+                        <div class="code-line"><span class="keyword">const</span> <span class="variable">futurePlans</span> = [</div>
+                        <div class="code-line array-item"><span class="string">"Travel the world together 🌍"</span>,</div>
+                        <div class="code-line array-item"><span class="string">"Trying every fine dine restaurants and cafes we can find ☕"</span>,</div>
+                        <div class="code-line array-item"><span class="string">"Collect more moments 📸"</span>,</div>
+                        <div class="code-line array-item"><span class="string">"Steal food from each other's plates 🍟"</span>,</div>
+                        <div class="code-line array-item"><span class="string">"Have movie nights 🎬"</span>,</div>
+                        <div class="code-line array-item"><span class="string">"Grow old and grumpy together 👵👴"</span>,</div>
+                        <div class="code-line array-item"><span class="string">"Keep annoying each other forever 😌"</span></div>
+                        <div class="code-line">];</div>
+                    </div>
+
+                    <div class="terminal-section">
+                        <div class="terminal-line typing-animation">> Running future simulation...</div>
+                        <div class="terminal-line typing-animation">> Calculating compatibility...</div>
+                        <div class="terminal-line typing-animation">> Compatibility score:</div>
+                        <div class="terminal-line typing-animation compatibility-score">99999999999999999999999%</div>
+                    </div>
+
+                    <div class="terminal-section">
+                        <div class="terminal-line typing-animation warning">> Warning:</div>
+                        <div class="terminal-line typing-animation warning">> Result exceeds calculator limitations.</div>
+                    </div>
+
+                    <div class="terminal-section">
+                        <div class="terminal-line typing-animation">> Simulating old age...</div>
+                        <div class="terminal-line typing-animation">> Outcome:</div>
+                        <div class="terminal-line typing-animation">> Still arguing over what to eat.</div>
+                    </div>
+
+                    <div class="terminal-section">
+                        <div class="terminal-line typing-animation">> Simulating colouring each other grays...</div>
+                        <div class="terminal-line typing-animation">> Outcome:</div>
+                        <div class="terminal-line typing-animation">> Still stealing each other's blankets.</div>
+                    </div>
+
+                    <div class="terminal-section">
+                        <div class="terminal-line typing-animation">> Conclusion:</div>
+                        <div class="terminal-line typing-animation result-text">Worth every single moment. 💕</div>
+                    </div>
+
+                    <div class="floating-elements-future">
+                        <div class="float-sparkle">✨</div>
+                        <div class="float-sparkle">✨</div>
+                        <div class="float-sparkle">✨</div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Secret Message Section -->
+            <div id="secret" class="section secret-section">
+                <div class="editor-header">
+                    <div class="file-tab">🔒 secret_message.txt</div>
+                </div>
+                <div class="editor-content secret-content">
+                    <div class="access-screen">
+                        <div class="access-text">Access level required:</div>
+                        <div class="access-type">Boyfriend Premium Edition™</div>
+                        <div class="access-granted">Access granted ✅</div>
+                        <div class="decrypting-text">Decrypting secret message...</div>
+                        <div class="blinking-cursor">█</div>
+                    </div>
+
+                    <div class="secret-message hidden">
+                        <div class="message-paragraph typing-animation">
+                            <p>You may have had to leave because life asked you to,</p>
+                            <p style="margin-top: 10px;">but somehow distance never managed</p>
+                            <p>to take you away from me.</p>
+                        </div>
+
+                        <div class="message-paragraph typing-animation" style="animation-delay: 3s;">
+                            <p>You became part of my routines,</p>
+                            <p>my thoughts,</p>
+                            <p>my good days,</p>
+                            <p>my bad days,</p>
+                            <p>and all the little moments in between.</p>
+                            <p style="margin-top: 10px;">Somewhere along the way,</p>
+                            <p>you stopped being someone I talked to,</p>
+                            <p>and became someone I carried with me everywhere.</p>
+                        </div>
+
+                        <div class="message-paragraph typing-animation" style="animation-delay: 6s;">
+                            <p>Distance has a funny way of making people believe</p>
+                            <p>that love is measured in kilometers.</p>
+                            <p style="margin-top: 10px;">But somehow,</p>
+                            <p>you made it feel measured in calls,</p>
+                            <p>inside jokes,</p>
+                            <p>late night conversations,</p>
+                            <p>and waiting for each other.</p>
+                        </div>
+
+                        <div class="message-paragraph typing-animation" style="animation-delay: 9s;">
+                            <p>I don't know what the future looks like.</p>
+                            <p>I don't know where we'll be in five years.</p>
+                            <p>I don't know what life will throw at us.</p>
+                            <p style="margin-top: 10px;">But I do know this.</p>
+                            <p>Meeting you</p>
+                            <p>was one of the easiest things to be grateful for.</p>
+                        </div>
+
+                        <div class="message-paragraph typing-animation" style="animation-delay: 12s;">
+                            <p>And if someday someone asks me</p>
+                            <p>what love felt like,</p>
+                            <p style="margin-top: 10px;">I think I'd remember this.</p>
+                            <p>Us.</p>
+                            <p>Choosing each other</p>
+                            <p>even when there were easier options.</p>
+                        </div>
+
+                        <div class="message-paragraph typing-animation" style="animation-delay: 15s;">
+                            <p>Thank you for existing.</p>
+                            <p>Thank you for staying.</p>
+                            <p>Thank you for being my favorite person.</p>
+                        </div>
+
+                        <div class="terminal-section typing-animation" style="animation-delay: 18s;">
+                            <div class="terminal-line">> Rechecking final message...</div>
+                            <div class="terminal-line">> No changes required.</div>
+                            <div class="terminal-line">> Saving to permanent memory...</div>
+                            <div class="terminal-line success">Success. ❤️</div>
+                        </div>
+
+                        <div class="final-cursor" style="animation-delay: 20s;">█</div>
+                    </div>
+
+                    <div class="floating-stars">
+                        <div class="star">⭐</div>
+                        <div class="star">⭐</div>
+                        <div class="star">⭐</div>
+                        <div class="star">⭐</div>
+                        <div class="star">⭐</div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Our Forever Section -->
+            <div id="forever" class="section forever-section">
+                <div class="editor-header">
+                    <div class="file-tab">❤️ our_forever.md</div>
+                </div>
+                <div class="editor-content forever-content">
+                    <div class="opening-archive typing-animation">
+                        > Opening memories archive...
+                    </div>
+
+                    <div class="forever-title typing-animation" style="animation-delay: 2s;">
+                        our_forever.md
+                    </div>
+
+                    <div class="photo-montage" style="animation-delay: 3s;">
+                        <div class="photo-scroll">
+                            <div class="photo-frame">
+                                <img class="memory-photo" src="placeholder-1.jpg" alt="Memory 1">
+                            </div>
+                            <div class="photo-frame">
+                                <img class="memory-photo" src="placeholder-2.jpg" alt="Memory 2">
+                            </div>
+                            <div class="photo-frame">
+                                <img class="memory-photo" src="placeholder-3.jpg" alt="Memory 3">
+                            </div>
+                            <div class="photo-frame">
+                                <img class="memory-photo" src="placeholder-4.jpg" alt="Memory 4">
+                            </div>
+                            <div class="photo-frame">
+                                <img class="memory-photo" src="placeholder-5.jpg" alt="Memory 5">
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="sleeping-cat-forever">
+                        (=^._.^=)zzz
+                    </div>
+
+                    <div class="drifting-stars">
+                        <div class="drift-star">⭐</div>
+                        <div class="drift-star">⭐</div>
+                        <div class="drift-star">⭐</div>
+                    </div>
+
+                    <div class="final-cursor-screen">
+                        █
+                    </div>
+                </div>
+            </div>
         </div>
-    </section>
-
-    <!-- Birthday Confirmation Section -->
-    <section class="birthday-section">
-        <div class="birthday-container">
-            <h2 class="section-title">🎂 happy_birthday.exe</h2>
-            <div class="terminal-box">
-                <p class="terminal-text">> Birthday confirmed ✅</p>
-                <p class="terminal-text">> Handsomeness increased by 13%</p>
-                <p class="terminal-text">> Wisdom increased by 4%</p>
-                <p class="terminal-text">> Beard status: Still loading...</p>
-                <p class="terminal-text">> Girlfriend affection level: MAXIMUM ❤️</p>
-            </div>
-        </div>
-    </section>
-
-    <!-- Childhood Photo Section -->
-    <section id="childhood" class="childhood-section">
-        <div class="childhood-content">
-            <div class="photo-placeholder">
-                📷 Childhood photo goes here
-            </div>
-            <div class="text-content">
-                <h2 class="section-title">Before the beard,</h2>
-                <p class="subtitle">(woh toh abhi bhi nai hai 😌)</p>
-                <p class="description">Before adulthood,</p>
-                <p class="description">Before responsibilities.</p>
-                <p class="description">There was just this tiny human who somehow grew up into my favorite person.</p>
-                <h3 class="love-message">Happy Birthday, love ❤️</h3>
-            </div>
-        </div>
-    </section>
-
-    <!-- First Meeting Section -->
-    <section class="meeting-section">
-        <div class="meeting-container">
-            <h2 class="section-title">📍 our_first_meeting.js</h2>
-            <div class="code-box">
-                <pre><code>const firstMeeting = {
-  firstWords: "That would be time consuming, sir.",
-  firstThought: "Exactly what I was thinking.",
-  realization: "Yep. This might be The One."
-}
-console.log("Loved your energy ever since 💜")</code></pre>
-            </div>
-            <div class="photo-placeholder">
-                📸 First picture together goes here
-            </div>
-        </div>
-    </section>
-
-    <!-- Chemistry Section -->
-    <section id="chemistry" class="chemistry-section">
-        <div class="chemistry-container">
-            <h2 class="section-title">🐈 Chemistry.exe successfully launched.</h2>
-            <p class="cat-text">🐾 (=^･ω･^=) She wasn't kidding.</p>
-        </div>
-    </section>
-
-    <!-- Reasons I Love You Section -->
-    <section class="reasons-section">
-        <div class="reasons-container">
-            <h2 class="section-title">💜 reasons_i_love_you.py</h2>
-            <div class="error-box">
-                <p class="error-text">ERROR: Array exceeded memory allocation.</p>
-            </div>
-            <div class="result-text">
-                <p>Result:</p>
-                <p class="highlight">Not parts of you.</p>
-                <p class="highlight">Just...</p>
-                <p class="highlight">all of you 💜</p>
-            </div>
-        </div>
-    </section>
-
-    <!-- Future Plans Section -->
-    <section id="future" class="future-section">
-        <div class="future-container">
-            <h2 class="section-title">🌅 future_plans.ts</h2>
-            <div class="plans-grid">
-                <div class="plan-item">☕ Cafes</div>
-                <div class="plan-item">🌍 Trips</div>
-                <div class="plan-item">🎬 Movies</div>
-                <div class="plan-item">🍟 Stolen fries</div>
-                <div class="plan-item">👵👴 Growing old together</div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Secret Message Section -->
-    <section id="message" class="secret-section">
-        <div class="secret-container">
-            <h2 class="section-title">🔒 secret_message.txt</h2>
-            <div class="secret-message">
-                <p>You may have had to leave because life asked you to,</p>
-                <p class="pause">but somehow distance never managed to take you away from me.</p>
-                <p class="pause">You became part of my routines, my thoughts, my good days, my bad days, and all the little moments in between.</p>
-                <p class="pause">Somewhere along the way, you stopped being someone I talked to, and became someone I carried with me everywhere.</p>
-                <p class="thank-you">Thank you for existing.</p>
-                <p class="thank-you">Thank you for staying.</p>
-                <p class="thank-you">Thank you for being my favorite person.</p>
-            </div>
-            <div class="save-status">
-                <p>> Saving to permanent memory...</p>
-                <p class="success">Success ❤️</p>
-            </div>
-        </div>
-    </section>
-
-    <!-- Footer -->
-    <footer class="footer">
-        <p>Made with 💜 for my favorite person</p>
-        <p>🐱 (=^･ω･^=)</p>
-    </footer>
+    </div>
 
     <script src="script.js"></script>
 </body>
